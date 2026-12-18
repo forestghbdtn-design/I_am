@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ильнар — Веб-разработчик из Стерлитамака</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header-in">
+      <a href="#" class="logo">Ильнар<span>.</span></a>
+      <nav class="nav">
+        <a href="#works">Работы</a>
+        <a href="#services">Что входит</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a href="#contact" class="btn-top">Написать</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="tag">Веб-разработчик • Стерлитамак</span>
+      <h1>Делаю сайты,<br>которые приводят<br><span class="accent">клиентов</span></h1>
+      <p>Лендинги, сайты услуг, онлайн-запись. Современно, быстро, адаптивно под телефон.</p>
+      <div class="hero-actions">
+        <a href="#works" class="btn">Смотреть работы</a>
+        <a href="#contact" class="btn-outline">Обсудить задачу</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Портфолио</span>
+        <h2>Мои работы</h2>
+        <p>Демо-макеты, сделанные под разные сферы. Каждый — с нуля, в своём стиле.</p>
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">Все</button>
+        <button class="filter" data-filter="food">Общепит</button>
+        <button class="filter" data-filter="sport">Спорт</button>
+        <button class="filter" data-filter="beauty">Бьюти</button>
+        <button class="filter" data-filter="build">Строительство</button>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+
+        <!-- ссылка -->
+        <a href="https://forestghbdtn-design.github.io/Nyachang/" target="_blank" class="work" data-category="food" style="--wbg:#0A1C1E; --wfg:#ffffff; --wac:#C5A880;">
+          <div class="work-preview">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <h3 class="work-title">NHA TRANG</h3>
+            <div class="work-foot"><span>Семейное кафе</span><span class="arrow">→</span></div>
+          </div>
+          <div class="work-meta"><span>Ресторан</span><span>Стерлитамак</span></div>
+        </a>
+
+        <!-- ссылка -->
+        <a href="https://forestghbdtn-design.github.io/chillout2/" target="_blank" class="work" data-category="food" style="--wbg:#080808; --wfg:#ffffff; --wac:#ccff00;">
+          <div class="work-preview">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <h3 class="work-title">CHILLOUT</h3>
+            <div class="work-foot"><span>Кальян-бар</span><span class="arrow">→</span></div>
+          </div>
+          <div class="work-meta"><span>Лаунж</span><span>Стерлитамак</span></div>
+        </a>
+
+        <!-- ссылка -->
+        <a href="https://forestghbdtn-design.github.io/sport/" target="_blank" class="work" data-category="sport" style="--wbg:#0a0a0a; --wfg:#ffffff; --wac:#00e5ff;">
+          <div class="work-preview">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <h3 class="work-title">SPORT CLUB</h3>
+            <div class="work-foot"><span>Фитнес-центр</span><span class="arrow">→</span></div>
+          </div>
+          <div class="work-meta"><span>Спорт</span><span>Стерлитамак</span></div>
+        </a>
+
+        <!-- ссылка -->
+        <a href="https://forestghbdtn-design.github.io/Belle26/" target="_blank" class="work" data-category="beauty" style="--wbg:#faf7f4; --wfg:#2a2226; --wac:#b08d6a;">
+          <div class="work-preview">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <h3 class="work-title">Belle</h3>
+            <div class="work-foot"><span>Студия красоты</span><span class="arrow">→</span></div>
+          </div>
+          <div class="work-meta"><span>Бьюти</span><span>Стерлитамак</span></div>
+        </a>
+
+        <!-- ссылка -->
+        <a href="https://forestghbdtn-design.github.io/Selena/" target="_blank" class="work" data-category="beauty" style="--wbg:#f7f5f2; --wfg:#1a1a1a; --wac:#c9a9a6;">
+          <div class="work-preview">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <h3 class="work-title">Selena</h3>
+            <div class="work-foot"><span>Салон красоты</span><span class="arrow">→</span></div>
+          </div>
+          <div class="work-meta"><span>Бьюти</span><span>Стерлитамак</span></div>
+        </a>
+
+        <!-- ссылка -->
+        <a href="https://forestghbdtn-design.github.io/build1/" target="_blank" class="work" data-category="build" style="--wbg:#0f172a; --wfg:#ffffff; --wac:#f59e0b;">
+          <div class="work-preview">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <h3 class="work-title">РЕМСТРОЙ</h3>
+            <div class="work-foot"><span>Ремонт квартир</span><span class="arrow">→</span></div>
+          </div>
+          <div class="work-meta"><span>Строительство</span><span>Стерлитамак</span></div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section services">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Что вы получаете</span>
+        <h2>Сайт под ключ</h2>
+      </div>
+      <div class="services-grid">
+        <div class="srv">
+          <span class="srv-num">01</span>
+          <h3>Дизайн под ваш бренд</h3>
+          <p>Никаких шаблонов. Цвета, шрифты и структура — под вашу сферу и задачи.</p>
+        </div>
+        <div class="srv">
+          <span class="srv-num">02</span>
+          <h3>Адаптив под телефон</h3>
+          <p>Сайт одинаково хорошо смотрится на компьютере, планшете и смартфоне.</p>
+        </div>
+        <div class="srv">
+          <span class="srv-num">03</span>
+          <h3>Форма заявки</h3>
+          <p>Клиент оставляет заявку в один клик. Уведомления приходят вам в WhatsApp или Telegram.</p>
+        </div>
+        <div class="srv">
+          <span class="srv-num">04</span>
+          <h3>Размещение в интернете</h3>
+          <p>Подключаю домен, размещаю сайт, проверяю скорость загрузки и работу на всех устройствах.</p>
+        </div>
+        <div class="srv">
+          <span class="srv-num">05</span>
+          <h3>Ваши фото и тексты</h3>
+          <p>Ставлю реальные фото работ, пишу продающие тексты под вашу аудиторию.</p>
+        </div>
+        <div class="srv">
+          <span class="srv-num">06</span>
+          <h3>Правки после сдачи</h3>
+          <p>Два круга бесплатных правок после сдачи. Дальше — по договорённости.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="contact-box">
+        <span class="tag">Связаться</span>
+        <h2>Обсудим ваш сайт?</h2>
+        <p>Напишите — расскажу, как это будет выглядеть для вашего бизнеса. Первый макет покажу бесплатно.</p>
+        <div class="contact-links">
+          <!-- ссылка -->
+          <a href="tel:+79608013072" class="contact-btn">Позвонить</a>
+          <!-- ссылка -->
+          <a href="https://wa.me/79608013072" target="_blank" class="contact-btn">WhatsApp</a>
+          <!-- ссылка -->
+          <a href="https://t.me/Jrbe83" target="_blank" class="contact-btn">Telegram</a>
+        </div>
+        <p class="contact-small">Стерлитамак и онлайн по всей России</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-in">
+      <span class="logo">ILNAR<span>.</span></span>
+      <p>© 2026 · Веб-разработка</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
